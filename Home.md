@@ -7,7 +7,6 @@ This page tracks the status of python programs in each sub-directory.
 ## List of programs ready to be merged:
 
 * tcp/tcp-bulk-send.py
-* udp/udp-echo.py
 * wireless/wifi-hidden-terminal.py
 * wireless/wifi-blockack.py
 * wireless/simple-ht-hidden-station.py
@@ -15,5 +14,6 @@ This page tracks the status of python programs in each sub-directory.
 ## List of programs that have [issues](https://github.com/mohittahiliani/ns-3-python-examples/issues):
 
 * tcp/star.py
+* udp/udp-echo.py
 * wireless/ht-wifi-network.py
 * wireless/vht-wifi-network.py
