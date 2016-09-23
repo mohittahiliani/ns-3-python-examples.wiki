@@ -4,7 +4,7 @@ The structure of this repo is equivalent to that of ns-3-dev/examples/, but for 
 
 This page tracks the status of python programs in each sub-directory.
 
-## List of programs ready to be merged:
+## List of programs ready to be merged in ns-3-dev:
 
 * tcp/tcp-bulk-send.py
 * wireless/wifi-hidden-terminal.py
